@@ -1,0 +1,12 @@
+{
+  "name": "la-ferme-savoyarde",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Site vitrine et espace admin - La Ferme Savoyarde",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
