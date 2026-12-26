@@ -1,0 +1,13 @@
+# Secrets / environnements locaux
+.env
+env.local
+
+# Journaux
+logs/
+
+# Comptes administrateurs (sensible)
+data/admin-users.json
+
+# Système
+.DS_Store
+Thumbs.db

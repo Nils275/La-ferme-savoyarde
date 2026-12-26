@@ -1,0 +1,239 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Ma demande - La Ferme Savoyarde</title>
+  <meta name="description" content="Votre sélection de confitures et vos coordonnées : envoyez-moi votre demande, à La Ferme Savoyarde.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ma demande - La Ferme Savoyarde">
+  <meta property="og:description" content="Votre sélection de confitures et vos coordonnées : envoyez-moi votre demande, à La Ferme Savoyarde.">
+  <meta property="og:image" content="assets/images/hero-confitures.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-normal-300_900-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-normal-300_700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/selection.css">
+</head>
+<body data-page="request">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header" data-site-header>
+    <div class="site-header__inner">
+      <nav class="site-nav site-nav--left" aria-label="Navigation principale">
+        <a class="site-nav__link" href="index.html">Accueil</a>
+        <a class="site-nav__link" href="notre-histoire.html">Notre histoire</a>
+        <a class="site-nav__link" href="confitures.html">Nos confitures</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="La Ferme Savoyarde, retour à l'accueil">
+        <span class="brand__top">La Ferme</span>
+        <span class="brand__main">Savoyarde</span>
+      </a>
+      <div class="site-header__right">
+        <nav class="site-nav site-nav--right" aria-label="Navigation secondaire">
+          <a class="site-nav__link" href="actualites.html">Actualités &amp; Recettes</a>
+          <a class="site-nav__link" href="contact.html">Contact</a>
+          <a class="site-nav__link" href="evenements-activites.html">Événements</a>
+        </nav>
+        <button class="selection-trigger" type="button" data-selection-open aria-haspopup="dialog" aria-controls="selection-drawer" aria-label="Ma demande">
+          <span class="selection-trigger__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 28" focusable="false"><rect x="5" y="1.5" width="14" height="4" rx="1.5" fill="currentColor"/><path d="M4 8.5A3.5 3.5 0 0 1 7.5 5h9A3.5 3.5 0 0 1 20 8.5V22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 17c4-2 6 1 10 0s4 1 6 0v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="currentColor" opacity=".8"/></svg>
+          </span>
+          <span class="selection-trigger__label">Ma demande</span>
+          <span class="selection-count" data-selection-count aria-hidden="true">0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle aria-label="Menu">
+          <span class="menu-toggle__label">Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <nav class="mobile-menu__nav" aria-label="Navigation mobile">
+        <a href="index.html"><span>01</span>Accueil</a>
+        <a href="notre-histoire.html"><span>02</span>Notre histoire</a>
+        <a href="confitures.html"><span>03</span>Nos confitures</a>
+        <a href="actualites.html"><span>04</span>Actualités &amp; Recettes</a>
+        <a href="contact.html"><span>05</span>Contact</a>
+      
+        <a href="evenements-activites.html"><span>06</span>Événements &amp; activités</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <p class="mobile-menu__place">Chamousset, Savoie</p>
+        <p class="mobile-menu__note">Confitures artisanales préparées avec soin.</p>
+        <a class="button button--solid" href="contact.html">Nous écrire<span class="button__icon" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+<section class="request-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Ma demande</span>
+    </nav>
+
+    <header class="request-head" data-reveal>
+      <span class="tag">Votre sélection</span>
+      <h1 class="request-title">Votre demande <span class="script">gourmande</span></h1>
+      <p>Indiquez-nous vos coordonnées afin que je puisse reprendre contact avec vous.</p>
+    </header>
+
+    <div class="request-empty" data-request-empty hidden>
+      <span class="selection-empty__mark" aria-hidden="true">✦</span>
+      <h2>Votre demande est vide</h2>
+      <p>Ajoutez quelques pots depuis le catalogue, puis revenez ici pour me les envoyer.</p>
+      <a class="button button--solid" href="confitures.html">Découvrir les confitures<span class="button__icon" aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="request-grid" data-request-layout>
+      <div class="request-main">
+        <form class="form-card" data-request-form novalidate>
+          <div class="form-card__head">
+            <h2 class="form-card__title">Vos coordonnées</h2>
+            <p>J'utilise ces informations uniquement pour vous répondre.</p>
+          </div>
+          <div class="form-grid">
+            <div class="field" data-field="firstName">
+              <label for="req-firstName">Prénom <span class="req">*</span></label>
+              <input id="req-firstName" name="firstName" type="text" autocomplete="given-name" required aria-describedby="req-firstName-error">
+              <span class="field__error" id="req-firstName-error"></span>
+            </div>
+            <div class="field" data-field="lastName">
+              <label for="req-lastName">Nom <span class="req">*</span></label>
+              <input id="req-lastName" name="lastName" type="text" autocomplete="family-name" required aria-describedby="req-lastName-error">
+              <span class="field__error" id="req-lastName-error"></span>
+            </div>
+            <div class="field" data-field="email">
+              <label for="req-email">Adresse e-mail <span class="req">*</span></label>
+              <input id="req-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="req-email-error">
+              <span class="field__error" id="req-email-error"></span>
+            </div>
+            <div class="field" data-field="phone">
+              <label for="req-phone">Téléphone <span class="field__hint">(facultatif)</span></label>
+              <input id="req-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="req-phone-error">
+              <span class="field__error" id="req-phone-error"></span>
+            </div>
+            <div class="field field--full" data-field="requestType">
+              <label for="req-requestType">Type de demande <span class="req">*</span></label>
+              <select id="req-requestType" name="requestType" required aria-describedby="req-requestType-error">
+                <option value="renseignements">Renseignements</option>
+                <option value="produits" selected>Demande de produits</option>
+                <option value="personnalisee">Demande personnalisée</option>
+                <option value="autre">Autre</option>
+              </select>
+              <span class="field__error" id="req-requestType-error"></span>
+            </div>
+            <div class="field field--full" data-field="message">
+              <label for="req-message">Message complémentaire <span class="field__hint">(facultatif)</span></label>
+              <textarea id="req-message" name="message" maxlength="3000" placeholder="Une préférence, une question, une occasion particulière…" aria-describedby="req-message-error"></textarea>
+              <span class="field__error" id="req-message-error"></span>
+            </div>
+            <div class="field field--full" data-field="consent">
+              <label class="checkbox" for="req-consent">
+                <input id="req-consent" name="consent" type="checkbox" required aria-describedby="req-consent-error">
+                <span>J'accepte que les informations saisies soient transmises à La Ferme Savoyarde pour traiter ma demande. J'ai lu la <a href="politique-confidentialite.html">politique de confidentialité</a>. <span class="req">*</span></span>
+              </label>
+              <span class="field__error" id="req-consent-error"></span>
+            </div>
+            <div class="form-status" data-request-status aria-live="polite" role="status"></div>
+            <div class="form-actions">
+              <p class="form-note">Aucun paiement en ligne. Les tarifs et modalités sont échangés directement avec moi.</p>
+              <button class="button button--solid" type="submit">
+                <span data-submit-label>Envoyer ma demande</span>
+                <span class="spinner" hidden aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <aside class="request-aside">
+        <div class="request-recap">
+          <h2 class="request-recap__title">Votre sélection</h2>
+          <div class="request-recap__list" data-request-recap-list></div>
+          <div class="request-recap__total"><span>Total</span><span data-request-recap-count>0 pot</span></div>
+          <button class="link-arrow request-recap__edit" type="button" data-selection-open>Modifier ma sélection<span aria-hidden="true">→</span></button>
+        </div>
+        <p class="request-recap__note">Pas de prix total ni de frais de livraison : les tarifs et modalités sont discutés directement avec moi.</p>
+      </aside>
+    </div>
+
+    <section class="request-confirmation" data-request-confirmation hidden>
+      <span class="request-confirmation__icon" aria-hidden="true">✓</span>
+      <h2 class="request-confirmation__title">Merci pour votre demande !</h2>
+      <p class="request-confirmation__p">Votre demande a bien été transmise. Je pourrai reprendre contact avec vous afin d'échanger sur votre sélection.</p>
+      <p class="request-confirmation__ref">Référence de la demande : <strong data-confirmation-ref></strong></p>
+      <div class="request-confirmation__items" data-confirmation-items></div>
+      <div class="request-confirmation__actions">
+        <a class="button button--solid" href="index.html">Retourner à l'accueil<span class="button__icon" aria-hidden="true">→</span></a>
+        <a class="button button--outline" href="confitures.html">Voir le catalogue</a>
+      </div>
+    </section>
+
+    <noscript><p class="empty-note">Activez JavaScript pour gérer votre sélection et envoyer votre demande.</p></noscript>
+  </div>
+</section>
+
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="index.html" aria-label="La Ferme Savoyarde, retour à l'accueil">
+            <span class="brand__top">La Ferme</span>
+            <span class="brand__main">Savoyarde</span>
+          </a>
+          <p>Confitures artisanales préparées avec soin à Chamousset, en Savoie.</p>
+          <p class="site-footer__signature">Vanessa Châtelain · Artisane confiturière</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Navigation de pied de page">
+          <p class="site-footer__label">Navigation</p>
+          <a href="index.html">Accueil</a>
+          <a href="notre-histoire.html">Notre histoire</a>
+          <a href="confitures.html">Nos confitures</a>
+          <a href="ou-trouver-nos-confitures.html">Où nous trouver</a>
+          <a href="evenements-activites.html">Événements &amp; activités</a>
+          <a href="actualites.html">Actualités &amp; Recettes</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="site-footer__contact">
+          <p class="site-footer__label">Contact</p>
+          <p>Chamousset<br>Savoie, France</p>
+          <a class="link-underline" href="contact.html">Formulaire de contact</a>
+          <a class="link-underline" href="contact.html?type=avis">Partager un avis</a>
+        </div>
+        <div class="site-footer__info">
+          <p class="site-footer__label">Informations</p>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="politique-confidentialite.html">Politique de confidentialité</a>
+          <a href="actualites.html">Le journal</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> La Ferme Savoyarde. Tous droits réservés.</p>
+        <p class="site-footer__made">Fait avec soin en Savoie <span aria-hidden="true">✦</span> Sans cookies publicitaires</p>
+      </div>
+    </div>
+    <div class="site-footer__wordmark" aria-hidden="true">La Ferme Savoyarde</div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/jam-visual.js" defer></script>
+  <script src="assets/js/selection.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/catalogue.js" defer></script>
+  <script src="assets/js/request.js" defer></script>
+  <script src="assets/js/sound.js" defer></script>
+  <script src="assets/js/back-to-top.js" defer></script>
+  <script src="assets/js/chatbot.js" defer></script>
+  <script src="assets/js/theme.js" defer></script>
+</body>
+</html>

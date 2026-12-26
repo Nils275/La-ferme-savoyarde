@@ -1,0 +1,584 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>La Ferme Savoyarde - Confitures artisanales à Chamousset, en Savoie</title>
+  <meta name="description" content="Mes confitures artisanales préparées à Chamousset, en Savoie. Découvrez mon univers gourmand, mes sélections de saison et mon savoir-faire.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La Ferme Savoyarde - Confitures artisanales en Savoie">
+  <meta property="og:description" content="Mes confitures artisanales, faites avec passion à Chamousset, en Savoie.">
+  <meta property="og:image" content="assets/images/hero-confitures.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-normal-300_900-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-normal-300_700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/selection.css">
+  <link rel="stylesheet" href="assets/css/noel.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header" data-site-header>
+    <div class="site-header__inner">
+      <nav class="site-nav site-nav--left" aria-label="Navigation principale">
+        <a class="site-nav__link" href="index.html">Accueil</a>
+        <a class="site-nav__link" href="notre-histoire.html">Notre histoire</a>
+        <a class="site-nav__link" href="confitures.html">Nos confitures</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="La Ferme Savoyarde, retour à l'accueil">
+        <span class="brand__top">La Ferme</span>
+        <span class="brand__main">Savoyarde</span>
+      </a>
+      <div class="site-header__right">
+        <nav class="site-nav site-nav--right" aria-label="Navigation secondaire">
+          <a class="site-nav__link" href="actualites.html">Actualités &amp; Recettes</a>
+          <a class="site-nav__link" href="contact.html">Contact</a>
+          <a class="site-nav__link" href="evenements-activites.html">Événements</a>
+        </nav>
+        <button class="selection-trigger" type="button" data-selection-open aria-haspopup="dialog" aria-controls="selection-drawer" aria-label="Ma demande">
+          <span class="selection-trigger__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 28" focusable="false"><rect x="5" y="1.5" width="14" height="4" rx="1.5" fill="currentColor"/><path d="M4 8.5A3.5 3.5 0 0 1 7.5 5h9A3.5 3.5 0 0 1 20 8.5V22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 17c4-2 6 1 10 0s4 1 6 0v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="currentColor" opacity=".8"/></svg>
+          </span>
+          <span class="selection-trigger__label">Ma demande</span>
+          <span class="selection-count" data-selection-count aria-hidden="true">0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle aria-label="Menu">
+          <span class="menu-toggle__label">Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <nav class="mobile-menu__nav" aria-label="Navigation mobile">
+        <a href="index.html"><span>01</span>Accueil</a>
+        <a href="notre-histoire.html"><span>02</span>Notre histoire</a>
+        <a href="confitures.html"><span>03</span>Nos confitures</a>
+        <a href="ou-trouver-nos-confitures.html"><span>04</span>Où nous trouver</a>
+        <a href="actualites.html"><span>05</span>Actualités &amp; Recettes</a>
+        <a href="contact.html"><span>06</span>Contact</a>
+      
+        <a href="evenements-activites.html"><span>07</span>Événements &amp; activités</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <p class="mobile-menu__place">Chamousset, Savoie</p>
+        <p class="mobile-menu__note">Confitures artisanales préparées avec soin.</p>
+        <a class="button button--solid" href="contact.html">Nous écrire<span class="button__icon" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- PROCHAIN MARCHÉ (rempli par assets/js/markets.js, masqué si aucun marché) -->
+    <div data-market-sign hidden></div>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__meta" data-reveal>
+          <span class="hero__meta-item"><span class="dot" aria-hidden="true"></span>Chamousset · Savoie</span>
+          <span class="hero__meta-item hero__meta-item--center">Confitures artisanales</span>
+          <span class="hero__meta-item">Depuis La Ferme Savoyarde</span>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line" data-reveal>Des confitures</span>
+          <span class="hero__line hero__line--accent" data-reveal>artisanales,
+            <svg class="hero__squiggle" viewBox="0 0 260 18" aria-hidden="true" focusable="false"><path d="M3 12c36-9 72-9 108 0s72 9 146-2" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+          </span>
+          <span class="hero__line hero__line--script" data-reveal><span class="hero__script">faites avec</span> passion</span>
+        </h1>
+
+        <div class="hero__stage">
+          <div class="hero__intro" data-reveal>
+            <p class="hero__lede">Découvrez mon univers gourmand et mes confitures préparées avec soin au cœur de la Savoie.</p>
+            <a class="button button--solid" href="confitures.html">Découvrir nos confitures<span class="button__icon" aria-hidden="true">→</span></a>
+          </div>
+
+          <figure class="hero__media" data-reveal>
+            <div class="hero__media-frame">
+              <img src="assets/images/hero-confitures.jpg" alt="Pot de confiture artisanale à la framboise, entrouvert, sur une table de ferme" width="1600" height="1600">
+            </div>
+            <figcaption class="hero__caption">Confitures préparées à Chamousset, en Savoie.</figcaption>
+            <span class="stamp stamp--hero" aria-hidden="true">
+              <svg viewBox="0 0 120 120" focusable="false">
+                <defs><path id="stamp-hero-path" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+                <text><textPath href="#stamp-hero-path">La Ferme Savoyarde · Confitures artisanales · Savoie · </textPath></text>
+              </svg>
+              <span class="stamp__center">LFS</span>
+            </span>
+          </figure>
+
+          <ul class="hero__tags" data-reveal aria-label="Nos confitures en trois mots">
+            <li><span class="hero__tag-num">01</span>Artisanal</li>
+            <li><span class="hero__tag-num">02</span>De saison</li>
+            <li><span class="hero__tag-num">03</span>À partager</li>
+          </ul>
+        </div>
+
+        <div class="hero__foot" data-reveal>
+          <a class="hero__scroll" href="#confitures">Faire défiler<span class="hero__scroll-line" aria-hidden="true"></span></a>
+          <p class="hero__signature">Vanessa Châtelain <span aria-hidden="true">✦</span> Artisane confiturière</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="accueil-apres-hero" data-ad-name="Accueil · après la présentation" data-ad-format="large" hidden></div>
+    <!-- CATEGORIES / PRODUITS -->
+    <section class="section section--products" id="confitures" aria-labelledby="products-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <span class="tag">À découvrir</span>
+          <h2 class="section-title" id="products-title">Un petit goût de Savoie à partager</h2>
+          <p class="section-lede">Des pots préparés à taille humaine, à déguster chez soi ou à offrir. Confitures, sélections de saison et coffrets : chacun trouve sa place sur la table.</p>
+        </header>
+
+        <div class="category-strip" data-reveal>
+          <a class="category-chip" href="confitures.html#confitures">
+            <span class="category-chip__img"><img src="assets/images/categorie-confitures.jpg" alt="" width="1600" height="1600" loading="lazy"></span>
+            <span>Confitures</span>
+          </a>
+          <a class="category-chip" href="confitures.html#saisons">
+            <span class="category-chip__img"><img src="assets/images/categorie-saison.jpg" alt="" width="1600" height="1600" loading="lazy"></span>
+            <span>Sélections de saison</span>
+          </a>
+          <a class="category-chip" href="confitures.html#coffrets">
+            <span class="category-chip__img"><img src="assets/images/categorie-coffrets.jpg" alt="" width="1600" height="1600" loading="lazy"></span>
+            <span>Coffrets &amp; assortiments</span>
+          </a>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card" href="confitures.html#confitures" data-reveal>
+            <figure class="category-card__media media">
+              <img src="assets/images/categorie-confitures.jpg" alt="Pots de confiture maison empilés, fermés de papier kraft" width="1600" height="1600" loading="lazy">
+            </figure>
+            <div class="category-card__body">
+              <div class="category-card__row">
+                <span class="category-card__kind">Notre activité</span>
+                <span class="category-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3 class="category-card__title">Confitures</h3>
+              <p class="category-card__text">Mes pots préparés au fil des fruits et des envies.</p>
+              <span class="category-card__link">Découvrir la catégorie</span>
+            </div>
+          </a>
+          <a class="category-card" href="confitures.html#saisons" data-reveal>
+            <figure class="category-card__media media">
+              <img src="assets/images/categorie-saison.jpg" alt="Panier d'abricots frais sur une table en bois" width="1600" height="1600" loading="lazy">
+            </figure>
+            <div class="category-card__body">
+              <div class="category-card__row">
+                <span class="category-card__kind">Au fil des fruits</span>
+                <span class="category-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3 class="category-card__title">Sélections de saison</h3>
+              <p class="category-card__text">Des fruits du moment réunis en sélections gourmandes.</p>
+              <span class="category-card__link">Voir les sélections</span>
+            </div>
+          </a>
+          <a class="category-card" href="confitures.html#coffrets" data-reveal>
+            <figure class="category-card__media media">
+              <img src="assets/images/categorie-coffrets.jpg" alt="Pot de confiture emballé de papier kraft et de ficelle, avec des épis séchés" width="1600" height="1600" loading="lazy">
+            </figure>
+            <div class="category-card__body">
+              <div class="category-card__row">
+                <span class="category-card__kind">À offrir</span>
+                <span class="category-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3 class="category-card__title">Coffrets &amp; assortiments</h3>
+              <p class="category-card__text">Pour partager un peu de Savoie autour d'une table.</p>
+              <span class="category-card__link">Découvrir les coffrets</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="section-actions" data-reveal>
+          <a class="button button--outline" href="confitures.html">Voir toutes nos confitures<span class="button__icon" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANNEAU ÉDITORIAL -->
+    <section class="section section--statement" aria-labelledby="statement-title">
+      <div class="container">
+        <div class="statement" data-reveal>
+          <div class="statement__head">
+            <p class="statement__kicker">La promesse de La Ferme Savoyarde</p>
+            <h2 class="statement__title" id="statement-title">Nous croyons que les bonnes choses se partagent, <em>un pot à la fois.</em></h2>
+          </div>
+          <div class="statement__grid">
+            <figure class="statement__media statement__media--main">
+              <img src="assets/images/histoire-atelier.jpg" alt="Mains remplissant un pot en verre de confiture dans une cuisine de ferme" width="1600" height="1600" loading="lazy">
+            </figure>
+            <div class="statement__aside">
+              <p>Des fruits, du temps, une cuisine ouverte : chez La Ferme Savoyarde, chaque pot raconte une journée de travail et l'envie de faire plaisir.</p>
+              <p>J'y prépare mes confitures avec une attention toute personnelle, entre les casseroles et les grands pots de verre.</p>
+              <a class="link-arrow" href="notre-histoire.html">Lire notre histoire<span aria-hidden="true">→</span></a>
+            </div>
+            <figure class="statement__media statement__media--small">
+              <img src="assets/images/editorial-collage-2.jpg" alt="Confiture versée à la cuillère dans un pot" width="1600" height="1600" loading="lazy">
+            </figure>
+          </div>
+          <span class="statement__ring statement__ring--one" aria-hidden="true"></span>
+          <span class="statement__ring statement__ring--two" aria-hidden="true"></span>
+          <span class="statement__script" aria-hidden="true">fait main</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARROUSEL ÉDITORIAL -->
+    <section class="section section--home-carousel" id="rendez-vous" aria-labelledby="home-carousel-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <span class="tag">Rendez-vous</span>
+            <h2 class="section-title" id="home-carousel-title">À vivre &amp; à découvrir</h2>
+          </div>
+          <a class="link-arrow" href="evenements-activites.html">Tous les événements<span aria-hidden="true">→</span></a>
+        </header>
+        <div class="home-carousel" data-home-carousel aria-roledescription="carrousel" aria-label="Événements et activités de La Ferme Savoyarde">
+          <p class="home-carousel__loading">Chargement des rendez-vous…</p>
+        </div>
+        <noscript><p class="empty-note">Activez JavaScript pour afficher les événements et activités.</p></noscript>
+      </div>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="accueil-avant-fruits" data-ad-name="Accueil · avant la sélection du moment" data-ad-format="large" hidden></div>
+    <!-- SÉLECTION SAISONNIÈRE -->
+    <section class="section section--promo" aria-labelledby="promo-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <span class="tag">Sélection du moment</span>
+          <h2 class="section-title" id="promo-title">Les fruits ont leur mot à dire</h2>
+        </header>
+        <div class="promo-grid">
+          <article class="promo-card promo-card--berry" data-reveal>
+            <div class="promo-card__head">
+              <span class="promo-card__label">Fruits rouges</span>
+              <h3 class="promo-card__title">Les rouges du moment</h3>
+            </div>
+            <figure class="promo-card__media media">
+              <img src="assets/images/promo-framboise.jpg" alt="Framboises fraîches empilées, couleur rubis" width="1600" height="1600" loading="lazy">
+            </figure>
+            <div class="promo-card__foot">
+              <p>Framboises, fraises : des fruits gourmands à retrouver au fil des pots.</p>
+              <a class="button button--cream" href="confitures.html#saisons">Voir la sélection<span class="button__icon" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="promo-card promo-card--apricot" data-reveal>
+            <div class="promo-card__head">
+              <span class="promo-card__label">À partager</span>
+              <h3 class="promo-card__title">Un pot à offrir, une histoire à raconter</h3>
+            </div>
+            <figure class="promo-card__media media">
+              <img src="assets/images/promo-abricot.jpg" alt="Bol d'abricots frais posé sur une table en bois" width="1600" height="1600" loading="lazy">
+            </figure>
+            <div class="promo-card__foot">
+              <p>Pour un cadeau qui a du goût, parlez-nous de votre envie.</p>
+              <a class="button button--cream" href="contact.html?type=coffret">M'écrire<span class="button__icon" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAVOIR-FAIRE -->
+    <section class="section section--craft" id="savoir-faire" aria-labelledby="craft-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <span class="tag">Savoir-faire</span>
+            <h2 class="section-title" id="craft-title">Des confitures préparées avec soin</h2>
+          </div>
+          <p class="section-lede">Quatre repères qui guident mon travail, sans jamais oublier l'essentiel : le plaisir de partager un bon pot.</p>
+        </header>
+
+        <div class="craft">
+          <div class="craft__list" data-accordion data-reveal>
+            <div class="acc-item is-open">
+              <h3 class="acc-item__heading">
+                <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="craft-panel-1" id="craft-trigger-1">
+                  <span class="acc-index">01</span>
+                  <span class="acc-label">Le goût des bonnes choses</span>
+                  <span class="acc-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="craft-panel-1" role="region" aria-labelledby="craft-trigger-1">
+                <div class="acc-panel__inner"><p>Des fruits qui inspirent des pots gourmands, à déguster simplement sur une tartine ou à la cuillère.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h3 class="acc-item__heading">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="craft-panel-2" id="craft-trigger-2">
+                  <span class="acc-index">02</span>
+                  <span class="acc-label">Une fabrication artisanale</span>
+                  <span class="acc-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="craft-panel-2" role="region" aria-labelledby="craft-trigger-2">
+                <div class="acc-panel__inner"><p>Je prépare mes confitures à Chamousset, en Savoie, à taille humaine.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h3 class="acc-item__heading">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="craft-panel-3" id="craft-trigger-3">
+                  <span class="acc-index">03</span>
+                  <span class="acc-label">Le soin apporté aux préparations</span>
+                  <span class="acc-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="craft-panel-3" role="region" aria-labelledby="craft-trigger-3">
+                <div class="acc-panel__inner"><p>Le souci d'un travail bien fait, à chaque étape, pour des pots qui se partagent avec plaisir.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h3 class="acc-item__heading">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="craft-panel-4" id="craft-trigger-4">
+                  <span class="acc-index">04</span>
+                  <span class="acc-label">Le plaisir de partager</span>
+                  <span class="acc-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="craft-panel-4" role="region" aria-labelledby="craft-trigger-4">
+                <div class="acc-panel__inner"><p>Des confitures à ouvrir à plusieurs, pour un petit-déjeuner, un goûter ou un cadeau.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="craft__media" data-reveal>
+            <div class="craft__media-round">
+              <img src="assets/images/savoir-faire.jpg" alt="Confiture de fruits rouges étalée sur une tranche de pain" width="1600" height="1600" loading="lazy">
+            </div>
+            <figcaption class="craft__caption">Du fruit au pot, avec soin.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__group">Confitures artisanales <span class="marquee__sep">✦</span> Savoie <span class="marquee__sep">✦</span> Fait main <span class="marquee__sep">✦</span> À partager <span class="marquee__sep">✦</span></span>
+        <span class="marquee__group">Confitures artisanales <span class="marquee__sep">✦</span> Savoie <span class="marquee__sep">✦</span> Fait main <span class="marquee__sep">✦</span> À partager <span class="marquee__sep">✦</span></span>
+      </div>
+    </div>
+
+    <!-- LOCALISATION -->
+    <section class="section section--location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="location" data-reveal>
+          <figure class="location__media">
+            <img src="assets/images/savoie-paysage.jpg" alt="Paysage de Savoie, vue sur les montagnes et la vallée" width="1600" height="1600" loading="lazy">
+            <figcaption>Paysage de Savoie.</figcaption>
+          </figure>
+          <div class="location__card">
+            <span class="tag">Notre activité</span>
+            <h2 class="location__title" id="location-title">Une histoire qui prend racine en Savoie</h2>
+            <p class="location__place"><span aria-hidden="true">◉</span>Chamousset, Savoie</p>
+            <p>La Ferme Savoyarde est une activité artisanale installée à Chamousset, en Savoie. Pour toute question, demande de renseignement ou envie de confitures, le formulaire de contact est le meilleur moyen de m'écrire.</p>
+            <a class="button button--outline" href="contact.html">Nous écrire<span class="button__icon" aria-hidden="true">→</span></a>
+          </div>
+          <span class="stamp stamp--location" aria-hidden="true">
+            <svg viewBox="0 0 120 120" focusable="false">
+              <defs><path id="stamp-location-path" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+              <text><textPath href="#stamp-location-path">Chamousset · Savoie · Confitures · </textPath></text>
+            </svg>
+            <span class="stamp__center">73</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVIS -->
+    <section class="section section--voices" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="voices">
+          <figure class="voices__media" data-reveal>
+            <img src="assets/images/jars-table.jpg" alt="Pots de confiture aux étiquettes manuscrites, posés sur un linge" width="1600" height="1600" loading="lazy">
+          </figure>
+          <div class="voices__panel" data-reveal>
+            <span class="tag tag--dark">Avis clients</span>
+            <h2 class="visually-hidden" id="voices-title">Avis de nos clients</h2>
+            <span class="voices__mark" aria-hidden="true">“</span>
+            <div class="voices__content" data-testimonials>
+              <div class="voices__rating" data-voice-rating></div>
+              <p class="voices__quote">Les avis de nos clients seront affichés ici. Nous ne publions que des retours authentiques : les premiers avis reçus trouveront leur place dans cette section.</p>
+              <p class="voices__author">La Ferme Savoyarde <span>Chamousset, Savoie</span></p>
+            </div>
+            <div class="voices__foot">
+              <a class="link-arrow" href="contact.html?type=avis">Partager votre avis<span aria-hidden="true">→</span></a>
+              <div class="voices__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+            </div>
+            <div class="review-invite review-invite--voices">
+              <div class="review-invite__body">
+                <p class="review-invite__eyebrow">Avis clients</p>
+                <h3 class="review-invite__title">Votre avis compte !</h3>
+                <p class="review-invite__text">Vous avez goûté nos confitures ? Nous serions ravis de connaître votre avis et de savoir ce que vous avez préféré.</p>
+              </div>
+              <a class="button button--solid" href="contact.html?type=avis">Partager mon avis<span class="button__icon" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="accueil-avant-actualites" data-ad-name="Accueil · avant le journal" data-ad-format="medium" hidden></div>
+    <!-- JOURNAL -->
+    <section class="section section--journal" id="actualites" aria-labelledby="journal-title">
+      <div class="container">
+        <header class="section-head section-head--journal" data-reveal>
+          <div>
+            <span class="tag">Le journal</span>
+            <h2 class="section-title" id="journal-title">Histoires, recettes et gourmandises</h2>
+          </div>
+          <a class="link-arrow" href="actualites.html">Toutes les actualités<span aria-hidden="true">→</span></a>
+        </header>
+        <div class="journal-list" data-home-posts data-reveal></div>
+        <noscript><p class="empty-note">Activez JavaScript pour afficher les articles du journal.</p></noscript>
+      </div>
+    </section>
+
+    <!-- PARTENAIRES -->
+    <section class="section section--partners" data-partners-section hidden aria-labelledby="partners-title">
+      <div class="container" data-partners-content></div>
+    </section>
+
+    <!-- FACEBOOK -->
+    <section class="section section--facebook" data-facebook-section hidden aria-labelledby="facebook-title">
+      <div class="container" data-facebook-content></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq">
+          <div class="faq__intro" data-reveal>
+            <span class="tag">FAQ</span>
+            <h2 class="section-title" id="faq-title">Questions <span class="script-word">fréquentes</span></h2>
+            <p>Où sont fabriquées les confitures, comment les découvrir ou comment me joindre : voici les réponses aux questions les plus courantes.</p>
+            <a class="button button--solid" href="contact.html">Poser une autre question<span class="button__icon" aria-hidden="true">→</span></a>
+          </div>
+          <div class="faq__list" data-faq data-reveal></div>
+          <noscript><p class="empty-note">Activez JavaScript pour afficher la FAQ.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENEZ NOUS RETROUVER -->
+    <section class="section section--find-us" data-find-us aria-labelledby="find-us-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <span class="tag">Notre activité</span>
+          <h2 class="section-title" id="find-us-title">Venez nous retrouver</h2>
+          <p class="section-lede">Retrouvez La Ferme Savoyarde au cœur de Chamousset, en Savoie.</p>
+        </header>
+        <div class="find-us">
+          <div class="find-us__card">
+            <h3 data-location-name>La Ferme Savoyarde</h3>
+            <address class="find-us__address" data-location-address>28 rue de la Mairie<br>73390 Chamousset<br>Savoie, France</address>
+            <p class="find-us__note">L'atelier n'est pas ouvert au public en permanence : contactez-moi avant une visite.</p>
+            <div class="find-us__actions">
+              <a class="button button--solid" data-location-route href="https://www.google.com/maps/dir/?api=1&amp;destination=28%20rue%20de%20la%20Mairie%2C%2073390%20Chamousset" target="_blank" rel="noopener">Calculer mon itinéraire<span class="button__icon" aria-hidden="true">→</span></a>
+              <a class="link-arrow" data-location-osm href="https://www.openstreetmap.org/?mlat=45.557242&amp;mlon=6.203107#map=17/45.557242/6.203107" target="_blank" rel="noopener">Voir sur OpenStreetMap<span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="find-us__map" data-home-map aria-label="Carte de La Ferme Savoyarde à Chamousset"></div>
+        </div>
+        <noscript><p class="empty-note">Activez JavaScript pour afficher la carte interactive.</p></noscript>
+      </div>
+    </section>
+
+    <!-- CTA CONTACT -->
+    <section class="section section--cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <p class="cta__script" aria-hidden="true">prenons contact</p>
+          <div class="cta__card">
+            <span class="tag tag--dark">Une envie, une question ?</span>
+            <h2 class="cta__title" id="cta-title">Écrivons-nous, partageons un pot.</h2>
+            <p>Une demande de renseignement, une envie de coffret, un avis à partager : je vous lis avec attention.</p>
+            <a class="button button--solid" href="contact.html">Prendre contact<span class="button__icon" aria-hidden="true">→</span></a>
+          </div>
+          <figure class="cta__media cta__media--left">
+            <img src="assets/images/jam-toast.jpg" alt="" width="1600" height="1600" loading="lazy">
+          </figure>
+          <figure class="cta__media cta__media--right">
+            <img src="assets/images/categorie-coffrets.jpg" alt="" width="1600" height="1600" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="index.html" aria-label="La Ferme Savoyarde, retour à l'accueil">
+            <span class="brand__top">La Ferme</span>
+            <span class="brand__main">Savoyarde</span>
+          </a>
+          <p>Confitures artisanales préparées avec soin à Chamousset, en Savoie.</p>
+          <p class="site-footer__signature">Vanessa Châtelain · Artisane confiturière</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Navigation de pied de page">
+          <p class="site-footer__label">Navigation</p>
+          <a href="index.html">Accueil</a>
+          <a href="notre-histoire.html">Notre histoire</a>
+          <a href="confitures.html">Nos confitures</a>
+          <a href="ou-trouver-nos-confitures.html">Où nous trouver</a>
+          <a href="evenements-activites.html">Événements &amp; activités</a>
+          <a href="actualites.html">Actualités &amp; Recettes</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="site-footer__contact">
+          <p class="site-footer__label">Contact</p>
+          <p>Chamousset<br>Savoie, France</p>
+          <a class="link-underline" href="contact.html">Formulaire de contact</a>
+          <a class="link-underline" href="contact.html?type=avis">Partager un avis</a>
+        </div>
+        <div class="site-footer__info">
+          <p class="site-footer__label">Informations</p>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="politique-confidentialite.html">Politique de confidentialité</a>
+          <a href="actualites.html">Le journal</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> La Ferme Savoyarde. Tous droits réservés.</p>
+        <p class="site-footer__made">Fait avec soin en Savoie <span aria-hidden="true">✦</span> Sans cookies publicitaires</p>
+      </div>
+    </div>
+    <div class="site-footer__wordmark" aria-hidden="true">La Ferme Savoyarde</div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/jam-visual.js" defer></script>
+  <script src="assets/js/selection.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/catalogue.js" defer></script>
+  <script src="assets/js/osm-map.js" defer></script>
+  <script src="assets/js/home-map.js" defer></script>
+  <script src="assets/js/markets.js" defer></script>
+  <script src="assets/js/home-carousel.js" defer></script>
+  <script src="assets/js/facebook.js" defer></script>
+  <script src="assets/js/partners.js" defer></script>
+  <script src="assets/js/noel.js" defer></script>
+  <script src="assets/js/sound.js" defer></script>
+  <script src="assets/js/back-to-top.js" defer></script>
+  <script src="assets/js/chatbot.js" defer></script>
+  <script src="assets/js/ads.js" defer></script>
+  <script src="assets/js/theme.js" defer></script>
+</body>
+</html>

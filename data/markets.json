@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T12:57:08.170Z",
+  "settings": {
+    "fallbackMessage": "",
+    "signTitle": "Retrouvez-nous au marché !"
+  },
+  "markets": [
+    {
+      "id": "marche-de-noel-2026-12-24",
+      "name": "Marché de Noel",
+      "date": "2026-12-27",
+      "startTime": "14:00",
+      "endTime": "20:00",
+      "address": "190 rue de perolin",
+      "postalCode": "73390",
+      "city": "Montmelliant",
+      "description": "On vas bien s'amuser !",
+      "image": "assets/images/uploads/1797941485073-a619a5944a7f.png",
+      "status": "scheduled",
+      "updatedAt": "2026-12-26T12:57:08.169Z",
+      "createdAt": "2026-12-22T09:52:58.955Z"
+    }
+  ]
+}
